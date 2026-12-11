@@ -7,7 +7,7 @@ RUN rm -rf /usr/share/nginx/html/* /etc/nginx/conf.d/default.conf
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 
 # Copy site files
-COPY index.html /usr/share/nginx/html/index.html
+COPY index.html robots.txt sitemap.xml og-image.png /usr/share/nginx/html/
 
 EXPOSE 80
 
